@@ -59,7 +59,7 @@ I've also hosted several local quizes and have strong public speaking skills.
   <a href="https://github.com/Brage1025"><img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub"></a>
   <a href="mailto:meb102025@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" title="Gmail" alt="Gmail"></a>
   <a href="https://dev.to/brage1025"><img src="https://skillicons.dev/icons?i=devto" title="DEV.to" alt="DEV.to"></a>
-  <a href="www.linkedin.com/in/brage-mellesdal-54ba48102/"><img src="https://skillicons.dev/icons?i=linkedin" title="LinkedIn" alt="LinkedIn"></a>
+  <a href="https://linkedin.com/in/brage-mellesdal-54ba48102/"><img src="https://skillicons.dev/icons?i=linkedin" title="LinkedIn" alt="LinkedIn"></a>
 </p>
 <p><small>Contact me via email for collaboration or inquiries.</small></p>
 
